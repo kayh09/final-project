@@ -182,7 +182,7 @@ let filteredRides = rides;
         </div>
 
         <h2>
-          HappyLand was built in 19999 to be the first theme park in Miami and
+          HappyLand was built in 1999 to be the first theme park in Miami and
           its the best one ever!
         </h2>
       </section>
